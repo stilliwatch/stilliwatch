@@ -8,6 +8,7 @@
          font-family: "Times New Roman";
           font-size: 16px;
           letter-spacing: 2px;
+            visibility: hidden;
         }
     </style>
 </head>
@@ -44,8 +45,11 @@
 }
 
 flicker();
+for (var line of lines) {
+    line.style.visibility = "visible";
+}
 setInterval(flicker, 800);
-
+        
         window.onscroll = function() {
             document.body.style.height = (window.scrollY + window.innerHeight * 3) + "px";
         };
