@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        p {
+            position: fixed;
+            color: white;
+            font-family: "Times New Roman";
+            font-size: 24px;
+            letter-spacing: 2px;
+            animation: drift 8s infinite;
+        }
+
+        @keyframes drift {
+            0% { margin-top: 0px; }
+            50% { margin-top: 12px; }
+            51% { margin-top: 9px; }
+            52% { margin-top: 12px; }
+            100% { margin-top: 0px; }
+        }
+    </style>
+</head>
+
+<body style="background: black; height: 300vh; margin: 0;">
+
+    <p style="top: 10%; left: 6%;">...life then... death...</p>
+    <p style="top: 28%; left: 36%;">it all ends the same...</p>
+    <p style="top: 52%; left: 8%;">yet still...</p>
+    <p style="top: 70%; left: 70%;">still i watch...</p>
+
+    <script>
+        window.onscroll = function() {
+            document.body.style.height = (window.scrollY + window.innerHeight * 3) + "px";
+        };
+    </script>
+
+</body>
+</html>
