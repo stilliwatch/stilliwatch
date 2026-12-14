@@ -24,8 +24,8 @@
         var lines = document.querySelectorAll("p");
 
         for (var line of lines) {
-            var text = line.innerText;
-            line.innerText = "";
+            var text = line.textContent;
+            line.textContent = "";
 
            for (var letter of text) {
                 line.innerHTML += "<span>" + letter + "</span>";
